@@ -38,9 +38,9 @@ nav a:is([aria-current],:hover):after,.visible h2:after,em:after{transform:rotat
 .hero{position:relative;display:flex;align-items:center;min-height:min(48vw,740px);padding:min(4.5vw,70px) 0 min(3.2vw,50px);isolation:isolate}
 .intro{width:52%;color:#080808}
 h1{line-height:1;font-weight:1000;letter-spacing:-.04em}
-.name{display:inline-block;position:relative;letter-spacing:-.008em;margin-left:-.05em;line-height:.91;font-size:min(11.55vw,177px);-webkit-text-stroke:.026em}
+.name{display:inline-block;position:relative;letter-spacing:-.008em;margin-left:-.05em;line-height:.91;font-size:min(6.7vw,96px);-webkit-text-stroke:.026em;white-space:nowrap}
 .name svg{position:absolute;width:16%;left:24%;bottom:98%;fill:none;stroke:var(--mark);stroke-width:11;stroke-linecap:round;overflow:visible}
-.full{display:block;font-size:min(4.04vw,62px);line-height:1.035;margin:.27em 0 .62em;letter-spacing:-.034em;-webkit-text-stroke:.012em}
+.full{display:block;font-size:min(3.5vw,52px);line-height:1.035;margin:.27em 0 .62em;letter-spacing:-.034em;-webkit-text-stroke:.012em}
 .full>span{display:block;white-space:nowrap}
 em{font-style:normal}
 em:after{bottom:-.1em;height:.24em}
@@ -225,8 +225,8 @@ footer .brand{font-size:25px}
   .brand{font-size:24px}.github{font-size:14px;padding:.4em .7em}
   #menu{margin-right:-9px}
   .hero{display:block;text-align:center;padding-top:12vw;padding-bottom:0}
-  .intro{width:100%}.name{font-size:clamp(67px,21vw,118px)}
-  .full{font-size:clamp(23px,7vw,39px);margin-top:.35em}
+  .intro{width:100%}.name{font-size:clamp(30px,12.8vw,84px)}
+  .full{font-size:clamp(22px,6.3vw,39px);margin-top:.35em}
   .joke{font-size:clamp(14px,3.98vw,20px)}
   .question{max-width:100%;font-size:clamp(14px,3.53vw,18px);text-wrap:balance}
   .wide{display:block}.actions{justify-content:center;margin-top:1.18em;gap:1em}

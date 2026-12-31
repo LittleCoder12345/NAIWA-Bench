@@ -126,7 +126,7 @@ function pairRow(row, index) {
     panel.append(element("p","本轮主页暂未展示该组合的成绩。"));
   }
   const preset = element("a","查看 Harness 配置 ↗");
-  preset.href = "https://github.com/Bool1020/FakePaperBench/blob/main/open-web-" + row.preset + "-108.yaml";
+  preset.href = "https://github.com/LittleCoder12345/NAIWA-Bench/blob/main/open-web-" + row.preset + "-108.yaml";
   panel.append(preset);
   const example = cases.find(item => item.preset === row.preset && (level === "all" || item.level === level));
   if (example) {
@@ -182,7 +182,7 @@ byId("download").onclick = () => {
   const text = csv.map(row => row.join(",")).join("\r\n");
   const file = URL.createObjectURL(new Blob(["\uFEFF",text], {type:"text/csv;charset=utf-8"}));
   const link = element("a");
-  link.download = "NAIWA-" + level + ".csv";
+  link.download = "NAIWA-Bench-" + level + ".csv";
   link.href = file;
   link.click();
   setTimeout(() => URL.revokeObjectURL(file),1000);
