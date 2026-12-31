@@ -119,9 +119,6 @@ function pairRow(row, index) {
     if (row.preset === "dsh" && level !== "L2") {
       panel.append(element("p","DeepSeek 缺少第 82 篇的 L3 答卷。","caption"));
     }
-    if (row.preset === "mcode") {
-      panel.append(element("p","在新增的 37 篇论文（65–101 号）中，MiniMax 每档只提交了 1 份可评分答卷。","caption"));
-    }
   } else {
     panel.append(element("p","本轮主页暂未展示该组合的成绩。"));
   }
