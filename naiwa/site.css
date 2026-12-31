@@ -21,7 +21,7 @@ a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulati
 header{position:sticky;top:0;background:var(--paper);z-index:5;border-bottom:var(--rule)}
 .bar,nav,.brand,.pill,.heading,.actions,.filters,.pager,.stats li,.circle{display:flex;align-items:center}
 .bar{height:var(--header);justify-content:space-between}
-.brand{gap:.35em;font:1000 clamp(26px,2.45vw,38px)/1 Nunito,sans-serif;letter-spacing:-.025em;-webkit-text-stroke:.025em}
+.brand{gap:.35em;font:1000 clamp(26px,2.45vw,38px)/1 Nunito,sans-serif;letter-spacing:-.025em;-webkit-text-stroke:.025em;white-space:nowrap}
 .brand img{width:1.55em;height:auto;transition:transform .4s var(--pop)}
 .brand:hover img{transform:rotate(-12deg) translateY(-4px)}
 nav{gap:clamp(28px,4.2vw,72px);font-size:clamp(16px,1.23vw,20px);font-weight:800}
@@ -38,7 +38,7 @@ nav a:is([aria-current],:hover):after,.visible h2:after,em:after{transform:rotat
 .hero{position:relative;display:flex;align-items:center;min-height:min(48vw,740px);padding:min(4.5vw,70px) 0 min(3.2vw,50px);isolation:isolate}
 .intro{width:52%;color:#080808}
 h1{line-height:1;font-weight:1000;letter-spacing:-.04em}
-.name{display:inline-block;position:relative;letter-spacing:-.008em;margin-left:-.05em;line-height:.91;font-size:min(6.7vw,96px);-webkit-text-stroke:.026em;white-space:nowrap}
+.name{display:inline-block;position:relative;letter-spacing:-.008em;margin-left:-.05em;line-height:.91;font-size:min(6.4vw,92px);-webkit-text-stroke:.026em;white-space:nowrap}
 .name svg{position:absolute;width:16%;left:24%;bottom:98%;fill:none;stroke:var(--mark);stroke-width:11;stroke-linecap:round;overflow:visible}
 .full{display:block;font-size:min(3.5vw,52px);line-height:1.035;margin:.27em 0 .62em;letter-spacing:-.034em;-webkit-text-stroke:.012em}
 .full>span{display:block;white-space:nowrap}
@@ -222,7 +222,7 @@ footer .brand{font-size:25px}
 @media(max-width:680px){
   .wrap{width:89%}
   nav{font-size:14px;padding-inline:5.5%}
-  .brand{font-size:24px}.github{font-size:14px;padding:.4em .7em}
+  .brand{font-size:clamp(17px,4.7vw,24px)}.github{font-size:14px;padding:.4em .7em}
   #menu{margin-right:-9px}
   .hero{display:block;text-align:center;padding-top:12vw;padding-bottom:0}
   .intro{width:100%}.name{font-size:clamp(30px,12.8vw,84px)}
@@ -257,7 +257,7 @@ footer .brand{font-size:25px}
   .actions .pill{padding:.6em 1em;font-size:15px}
   .stats li{padding-left:0;font-size:13px}.stats li:nth-child(even){padding-left:12%}
   .pager{gap:4px;font-size:14px}.circle{width:30px;height:30px}
-  .stage{padding:14px}.github{font-size:13px}.brand{font-size:22px}
+  .stage{padding:14px}.github{font-size:13px}.brand{font-size:clamp(15px,4.7vw,18px)}
 }
 
 /* Selected answers */
