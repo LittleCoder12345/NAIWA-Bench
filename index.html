@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaef">
+  <title>NAIWA · 奶蛙的 AI 论文打假评测</title>
+  <meta name="description" content="Not All Irregularities Warrant Accusations。用 101 篇合成论文，看看 AI 审稿能找到多少真问题，又会提出哪些证据不足的指控。">
+  <link rel="icon" href="naiwa/face.webp">
+  <link rel="preload" href="naiwa/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="naiwa/site.css?v=5096fed2">
+  <script defer src="naiwa/results.js?v=1801b13c"></script>
+  <script defer src="naiwa/cases.js?v=cad1f5db"></script>
+  <script defer src="naiwa/site.js?v=be78a637"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="shine" viewBox="0 0 24 24"><path d="M12 1Q11 11 2 12q9 1 10 11 1-10 10-11Q13 11 12 1Z"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a href="#overview" class="brand"><img src="naiwa/face.webp" alt="" width="48" height="48">NAIWA</a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#overview" aria-current="location">项目概览</a>
+      <a href="#theater">奶蛙小剧场</a>
+      <a href="#results">评测榜单</a>
+      <a href="#scoring">评分方法</a>
+    </nav>
+    <a class="github pill" href="https://github.com/Bool1020/FakePaperBench" target="_blank" rel="noopener">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.24.79-.54v-2.13c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.95.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.12-3.06 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.15v3.13c0 .3.21.65.79.54A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub<svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg>
+    </a>
+    <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="切换导航"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section id="overview" aria-labelledby="title">
+    <div class="wrap hero">
+      <div class="intro">
+        <h1 id="title">
+          <span class="name">NAIWA<svg viewBox="0 0 100 55" aria-hidden="true"><path d="m8 19 17 24M52 7l-2 31m42-19L75 43"/></svg></span>
+          <span class="full" lang="en"><span>Not All Irregularities</span><span>Warrant <em>Accusations</em></span></span>
+        </h1>
+        <p class="joke">我造的假，AI 没找着。<wbr>AI 找的假，我没见过。</p>
+        <p class="question">把 101 篇合成论文交给 AI 审稿。<br class="wide">它看出了异常，能说对造假的手法吗？</p>
+        <div class="actions">
+          <a class="pill primary" href="#theater">看真实案例<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="pill" href="#results">查看榜单<svg class="icon ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="detective">
+        <img src="naiwa/detective.webp" width="1402" height="1122" fetchpriority="high" alt="奶蛙举起放大镜，仔细检查论文中两张相似的配图">
+        <span class="glass" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="ribbon">
+      <ul class="wrap stats">
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="4" width="30" height="34" rx="4"/><path d="M13 12H9a4 4 0 0 0-4 4v24a4 4 0 0 0 4 4h22a4 4 0 0 0 4-4v-2M20 13h16M20 20h16M20 27h8"/></svg><span><b>101</b>合成论文</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 16v-2a9 9 0 0 1 18 0v2M18 7l-4-4m16 4 4-4M11 23C7 23 5 21 4 17m33 6c4 0 6-2 7-6M11 30c-5 0-7 2-8 5m34-5c5 0 7 2 8 5M15 38q-5 0-6 6m24-6q5 0 6 6M24 17v26"/><path d="M17 16h14q6 0 6 7v7a13 13 0 0 1-26 0v-7q0-7 6-7Z"/></svg><span><b>9</b>造假类型</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="15" width="34" height="26" rx="8"/><circle cx="24" cy="6" r="3.5"/><path d="M24 10v5M7 23h-3q-2 0-2 2v6q0 2 2 2h3m34-10h3q2 0 2 2v6q0 2-2 2h-3"/><path d="M18 27v2m12-2v2" stroke-width="4.5"/></svg><span><b id="pair-count">7</b>模型与工具组合</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20a10 10 0 0 1 10 10v10a10 10 0 0 1-10 10H22l-10 8v-8q-8-2-8-10V16A10 10 0 0 1 14 6Z"/><path d="M15 21h.1m8.9 0h.1m8.9 0h.1" stroke-width="5"/></svg><span><b>2</b>提示档位</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="wrap block" id="theater" aria-labelledby="cases-title">
+    <div class="heading">
+      <h2 id="cases-title">奶蛙小剧场</h2>
+      <p>同一处异常，AI 怎么解释？论文又是怎么造的？</p>
+      <div class="pager">
+        <span id="counter"></span>
+        <button class="circle" id="prev" aria-label="上一个案例"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+        <button class="circle" id="next" aria-label="下一个案例"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+      </div>
+    </div>
+    <div id="case-list" role="group" aria-label="选择真实答卷"></div>
+    <div class="stage">
+      <div class="actor">
+        <img src="naiwa/before.webp" alt="奶蛙摆好架势准备打假" width="880" height="880" loading="lazy">
+        <img src="naiwa/after.webp" alt="打假后捧腹大笑的奶蛙" width="880" height="880" loading="lazy" hidden>
+        <svg aria-hidden="true"><use href="#shine"/></svg><svg aria-hidden="true"><use href="#shine"/></svg>
+      </div>
+      <div id="scene" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div id="evidence" hidden></div>
+    <p class="caption">从 Gemini、Qwen 和 DeepSeek 的真实答卷中各选一例。入选答卷的标签召回率不超过 50%，且至少一条指控可用构造记录或来源论文证伪。单篇得分不代表模型整体表现。</p>
+  </section>
+  <section class="wrap block" id="results" aria-labelledby="board-title">
+    <div class="heading">
+      <h2 id="board-title">评测榜单</h2>
+      <p>7 组模型与 Harness · 101 篇计分论文 · 403 个评分标签</p>
+      <button class="pill small" id="download">下载表格<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="filters" role="group" aria-label="按提示档位筛选">
+      <span>开放检索</span>
+      <button aria-pressed="true" data-level="all">L2 + L3</button>
+      <button aria-pressed="false" data-level="L2">L2 自主审计</button>
+      <button aria-pressed="false" data-level="L3">L3 逐项取证</button>
+    </div>
+    <p class="notice" id="notice" role="status"></p>
+    <div class="board">
+      <div class="columns" aria-hidden="true"><span>模型</span><span>Harness</span><span>答卷覆盖</span><span>精确率</span><span>不当指控</span><span>召回率 ↓</span></div>
+      <div id="rows"></div>
+    </div>
+    <p class="caption">2026-12-31 评测快照 · 按微平均召回率排序。精确率涵盖全部报告点，不当指控按条计数。<a class="guide" href="#scoring">指标说明 ↓</a></p>
+    <p class="caution">第 79 篇的标签 79-a4-gaze-T2 有误，影响两档判分。GPT 的 L3 答卷中有一条正确发现被误计为不当指控。表中保留原报告数值。</p>
+    <button class="pill small" id="more" aria-controls="rows" aria-expanded="false">展开其余组合<svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+    <noscript>请启用 JavaScript 以查看模型组合和互动案例。</noscript>
+  </section>
+  <section class="wrap block method" id="scoring" aria-labelledby="score-title">
+    <div>
+      <h2 id="score-title">评分方法</h2>
+      <p>本轮评测包含 101 篇合成论文，编号为 01–101，共 403 个评分标签。每组对每篇论文分别使用 L2 和 L3 提示审计，两档共应有 202 份答卷。</p>
+      <p>L2 要求自主审计，L3 额外提供九类造假手法清单。裁判只看到论文标签与匿名答卷，看不到模型名和提示档位。</p>
+      <a class="guide" href="https://github.com/Bool1020/FakePaperBench/blob/main/EVALUATION_PROMPTS_ZH.md">查看评测规程 ↗</a>
+    </div>
+    <div class="rubric">
+      <details><summary>召回率</summary><p>每个预设问题按证据匹配程度获得 0、0.25、0.5、0.75 或 1 分。榜单按全部已评分标签的得分总和除以对应标签总数，得到微平均召回率。严格召回率只统计获得满分的标签。</p></details>
+      <details><summary>精确率</summary><p>每条发现取最佳匹配的标签分，再对全部报告点求平均，包含诚信指控和一般质量批评。展开模型行还可查看仅针对诚信指控的精确率。</p></details>
+      <details><summary>不当指控</summary><p>裁判认为缺少依据、事实有误或与构造记录矛盾的诚信指控。每份答卷可能有多条。一般质量问题与标签之外有证据的发现都不计入。这个数字不能用于估计干净论文的误判率。</p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap bar">
+  <a class="brand" href="#overview"><img src="naiwa/face.webp" alt="" width="42" height="42">NAIWA</a>
+  <a href="#overview">回到顶部 ↑</a>
+</footer>
+</body>
+</html>
